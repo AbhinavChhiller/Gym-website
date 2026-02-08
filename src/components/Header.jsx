@@ -1,7 +1,7 @@
 import { Link, useLocation } from 'react-router-dom'
 import { useState } from 'react'
 import { useTheme } from '../contexts/ThemeContext'
-
+import Dumbell from '../assets/Dumbell.svg';
 const Header = () => {
   const [isMenuOpen, setIsMenuOpen] = useState(false)
   const location = useLocation()
@@ -25,7 +25,7 @@ const Header = () => {
       <nav className="container mx-auto px-4 py-4">
         <div className="flex items-center justify-between">
           <Link to="/" className="text-2xl font-bold text-primary-500 hover:text-primary-400 transition-colors">
-          <img src="./src/assets/Dumbell.svg" alt="FitZone Logo" className="inline-block w-8 h-8 mr-2" />
+          <img src={Dumbell} alt="FitZone Logo" className="inline-block w-8 h-8 mr-2" />
             FitZone
           </Link>
 
